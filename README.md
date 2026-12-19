@@ -7,3 +7,8 @@ API REST para gerenciamento de projetos e tarefas, desenvolvida como projeto pr�
 - Spring Boot 4
 - PostgreSQL
 - Docker
+
+## Entidades
+- **Usuário:** nome, e-mail, senha (autenticação com JWT)
+- **Projeto:** título, descrição, pertence a um Usuário
+- **Tarefa:** título, status (A_FAZER, EM_ANDAMENTO, CONCLUIDA), prioridade, data limite, pertence a um Projeto
