@@ -8,6 +8,7 @@ API REST para gerenciamento de projetos e tarefas, desenvolvida como projeto pr�
 - PostgreSQL
 - Docker
 - Spring Security + JWT
+- Flyway
 
 ## Entidades
 - **Usuário:** nome, e-mail, senha (autenticação com JWT)
